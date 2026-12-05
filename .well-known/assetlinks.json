@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.lakhaparschoolmundra_png.twa",
+        "sha256_cert_fingerprints": ["E1:35:D0:F1:9C:02:1B:9F:F3:6C:16:7B:87:04:2B:AE:E1:18:0C:38:04:E5:FF:30:56:F0:E0:98:8E:78:2E:79"]
+      }
+    }]
